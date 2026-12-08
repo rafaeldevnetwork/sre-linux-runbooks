@@ -1,0 +1,8 @@
+# Normaliza fim de linha: o repositorio guarda sempre LF.
+* text=auto eol=lf
+
+# Regras explicitas: scripts e documentacao devem ser LF mesmo em checkout no Windows
+# (CRLF quebra o shebang e o bash em servidores Linux).
+*.py text eol=lf
+*.sh text eol=lf
+*.md text eol=lf
