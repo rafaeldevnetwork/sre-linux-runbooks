@@ -45,3 +45,13 @@ dist/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Dados de execucao / exports locais (CDR, estado de retomada, locks, bancos locais)
+*.csv
+*.state
+*.lock
+*.sqlite
+*.db
+
+# Capturas de tela (podem conter IPs/codigos reais)
+Screenshot*.png
